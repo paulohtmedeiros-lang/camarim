@@ -19,6 +19,13 @@ jobs:
         with:
           xcode-version: latest-stable
 
+      - name: Garantir o compilador do Metal
+        run: |
+          pronto() { echo '#include <metal_stdlib>' > "$RUNNER_TEMP/t.metal" && xcrun -sdk iphoneos metal -c "$RUNNER_TEMP/t.metal" -o "$RUNNER_TEMP/t.air"; }
+          pronto || { xcodebuild -downloadComponent MetalToolchain && pronto; } || sudo xcode-select -s /Applications/Xcode_16.4.app
+          pronto
+          xcodebuild -version
+
       - name: Instalar XcodeGen
         run: brew install xcodegen
 
