@@ -54,7 +54,7 @@ final class AppModel: ObservableObject {
             return pronto
         }
         engine.onAudioFrame = { [weak self] sb in
-            guard let self else { return nil }
+            guard let self else { return sb }
             let novo = self.som.processar(sb) ?? sb
             self.audio.process(novo)
             return novo
