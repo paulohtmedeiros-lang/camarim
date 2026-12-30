@@ -1,0 +1,29 @@
+{
+  "ordem": ["ganho","comprime","contraste","saturacao","modo","tomR","tomG","tomB","preto","macio","nitidez","croma","cromaDesl","grao","graoCor","graoTam","entrelaca","linha","brilho","brilhoLim","risco","fantasma","rastro","tremor","cabeca","faixa","dropout","bloco","focoIR","peleIR","vinheta","padrao","altasR","altasG","altasB","alvo"],
+  "padrao": {"ganho":1,"comprime":0,"contraste":1,"saturacao":1,"tomR":1,"tomG":1,"tomB":1,"graoTam":1,"altasR":1,"altasG":1,"altasB":1,"brilhoLim":0.5},
+  "quadros": [
+    {"id":"deitado","nome":"Deitado 16:9","curto":"16:9","l":1920,"a":1080,"conteudo":1.7777778},
+    {"id":"tv","nome":"TV antiga 4:3","curto":"4:3","l":1440,"a":1080,"conteudo":1.3333333},
+    {"id":"tvlados","nome":"4:3 com laterais desfocadas","curto":"4:3 +","l":1920,"a":1080,"conteudo":1.3333333},
+    {"id":"empe","nome":"Em pé 9:16","curto":"9:16","l":1080,"a":1920,"conteudo":0.5625},
+    {"id":"tvreels","nome":"4:3 dentro do vertical","curto":"Reels","l":1080,"a":1920,"conteudo":1.3333333}
+  ],
+  "visuais": [
+    {"id":"noturna","nome":"Visão noturna","curto":"Noturna","linhas":480,"ev":1.5,"noite":true,"texto":"noturna","som":"hi8",
+     "p":{"ganho":14,"comprime":1,"contraste":1.2,"saturacao":0,"modo":1,"macio":0.9,"nitidez":0.7,"grao":0.2,"graoTam":1,"brilho":0.6,"brilhoLim":0.1,"fantasma":0.34,"focoIR":0.72,"peleIR":0.8,"vinheta":0.55,"padrao":0.025,"linha":0.1,"entrelaca":0.5,"alvo":0.34}},
+    {"id":"infra","nome":"Infravermelho","curto":"Infra","linhas":480,"ev":1.2,"noite":true,"texto":"hi8","som":"hi8",
+     "p":{"ganho":11,"comprime":1,"contraste":1.32,"saturacao":0,"macio":0.9,"nitidez":0.8,"grao":0.13,"graoTam":1.2,"brilho":0.7,"brilhoLim":0.1,"fantasma":0.28,"focoIR":0.75,"peleIR":1,"vinheta":0.6,"preto":0.02,"entrelaca":0.7,"linha":0.06,"tomR":0.96,"tomG":1,"tomB":1,"padrao":0.015,"alvo":0.34}},
+    {"id":"hi8","nome":"Hi8","curto":"Hi8","linhas":480,"ev":0,"noite":false,"texto":"hi8","som":"hi8",
+     "p":{"ganho":1.55,"comprime":0.6,"contraste":1.02,"saturacao":0.82,"tomR":0.9,"tomG":0.98,"tomB":1.1,"altasR":1.05,"altasG":1,"altasB":0.93,"preto":0.055,"macio":1,"nitidez":1.1,"croma":4,"cromaDesl":2,"grao":0.055,"graoCor":0.045,"graoTam":1.2,"entrelaca":0.9,"linha":0.06,"brilho":0.5,"brilhoLim":0.35,"risco":0.2,"fantasma":0.12,"tremor":0.5,"dropout":0.25,"vinheta":0.18}},
+    {"id":"minidv","nome":"MiniDV","curto":"MiniDV","linhas":480,"ev":0.2,"noite":false,"texto":"dv","som":"dv",
+     "p":{"ganho":1.45,"comprime":0.15,"contraste":1.18,"saturacao":1.22,"tomR":0.97,"tomG":1.0,"tomB":1.04,"altasR":1.02,"altasG":1.0,"altasB":0.97,"nitidez":1.9,"croma":2,"cromaDesl":0.5,"grao":0.032,"graoCor":0.022,"graoTam":1,"entrelaca":1,"linha":0.03,"brilho":0.25,"brilhoLim":0.55,"risco":0.45,"preto":0.02}},
+    {"id":"vhs","nome":"VHS","curto":"VHS","linhas":480,"ev":0,"noite":false,"texto":"vhs","som":"vhs",
+     "p":{"ganho":1.35,"comprime":0.5,"contraste":1.06,"saturacao":1.18,"tomR":1.04,"tomG":0.96,"tomB":1.02,"altasR":1.06,"altasG":0.99,"altasB":0.9,"preto":0.06,"macio":2.1,"nitidez":0.9,"croma":9,"cromaDesl":5,"grao":0.06,"graoCor":0.06,"graoTam":1.6,"entrelaca":0.6,"linha":0.08,"brilho":0.45,"brilhoLim":0.4,"fantasma":0.18,"tremor":1.2,"cabeca":1,"faixa":0.45,"dropout":1,"vinheta":0.22}},
+    {"id":"celular","nome":"Celular 2007","curto":"2007","linhas":256,"ev":0,"noite":false,"texto":"nada","som":"celular",
+     "p":{"ganho":1.25,"comprime":0,"contraste":1.22,"saturacao":1.12,"tomR":1.03,"tomG":1.0,"tomB":0.88,"altasR":1.05,"altasG":1.0,"altasB":0.90,"nitidez":0.5,"grao":0.012,"graoCor":0.0,"bloco":1.25,"brilho":0.3,"brilhoLim":0.45,"vinheta":0.15,"preto":0.03}},
+    {"id":"palco","nome":"Palco","curto":"Palco","linhas":540,"ev":-0.5,"noite":true,"texto":"nada","som":"estourado",
+     "p":{"ganho":4,"comprime":0.8,"contraste":1.45,"saturacao":0.3,"tomR":0.34,"tomG":0.62,"tomB":1.28,"altasR":0.78,"altasG":0.95,"altasB":1.16,"macio":1,"grao":0.13,"graoCor":0.02,"graoTam":1.4,"brilho":1.6,"brilhoLim":0.16,"risco":0.12,"fantasma":0.22,"rastro":0.45,"vinheta":0.6,"alvo":0.13}},
+    {"id":"rastro","nome":"Rastro","curto":"Rastro","linhas":600,"ev":0.4,"noite":true,"texto":"nada","som":"limpo",
+     "p":{"ganho":6,"comprime":0.9,"contraste":1.36,"saturacao":0,"macio":0.8,"grao":0.15,"graoTam":1.7,"brilho":0.7,"brilhoLim":0.22,"fantasma":0.68,"rastro":0.93,"vinheta":0.45,"preto":0.015,"alvo":0.24}}
+  ]
+}
